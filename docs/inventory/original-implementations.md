@@ -179,4 +179,4 @@ Do not remove these directories during discovery. Removal or replacement should 
 - The current planner providers are hosted APIs or external local servers; no Skyfall-owned planner model is bundled.
 - The only pinned local model catalog is for speech-to-text (`src/freefall/audio/local_speech.py`), not planner inference.
 - OCR has no implementation found in Python, Swift or Rust source.
-- The original model's identity, recoverability and intended behaviour remain **Unknown**; see `docs/investigations/INV-001-local-model.md` and `docs/investigations/INV-005-inventory-gaps.md`.
+- The original model's identity, recoverability and intended behaviour remain **Unknown**. T-002 removed original-model recovery as a product requirement; a designated local model profile remains a release gate. See `docs/investigations/INV-001-local-model.md`, `docs/investigations/INV-005-inventory-gaps.md` and `docs/requirements/product-requirements.md`.

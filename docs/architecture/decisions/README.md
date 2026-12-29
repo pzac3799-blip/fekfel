@@ -18,7 +18,9 @@ Do not record a technology as selected merely because it appears in the proposal
 
 Initial records to create when evidence exists:
 
-- `ADR-001-target-product-boundary.md`
-- `ADR-002-local-inference-engine.md`
-- `ADR-003-windows-automation.md`
-- `ADR-004-ui-and-packaging.md`
+- `ADR-001-target-product-boundary.md` — accepted by T-007 (product/workspace boundary).
+- `ADR-002-local-inference-engine.md` — proposed by T-007; adapter boundary accepted, engine/profile selection pending T-008.
+- `ADR-003-windows-automation.md` — accepted by T-007 (Windows adapter boundary from T-005).
+- `ADR-004-ui-and-packaging.md` — accepted by T-006 (egui/eframe MVP UI + Inno Setup packaging; T-012/T-014 proof gates remain).
+- `ADR-005-rust-workspace-boundaries.md` — accepted by T-007 (crate graph, policy gateway).
+- `ADR-006-persistence-and-test-seams.md` — accepted by T-007 (local persistence and test seams).
