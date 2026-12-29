@@ -1,0 +1,21 @@
+{
+  "authority": "docs/tasks/master-index.md",
+  "status_sync": "Every status change updates this manifest and the Markdown index in the same integrated commit.",
+  "tasks": [
+    {"id":"T-001","title":"Complete evidence inventory","status":"COMPLETE","depends_on":[]},
+    {"id":"T-002","title":"Resolve product requirements","status":"READY","depends_on":["T-001"]},
+    {"id":"T-003","title":"Investigate Skyfall model recovery","status":"READY","depends_on":["T-001"]},
+    {"id":"T-004","title":"Compare local inference engines","status":"NOT STARTED","depends_on":["T-003"]},
+    {"id":"T-005","title":"Specify Windows capability contracts","status":"NOT STARTED","depends_on":["T-001","T-002"]},
+    {"id":"T-006","title":"Select UI and packaging approach","status":"NOT STARTED","depends_on":["T-002","T-005"]},
+    {"id":"T-007","title":"Define Rust workspace contracts","status":"NOT STARTED","depends_on":["T-002","T-004","T-005"]},
+    {"id":"T-008","title":"Build inference proof harness","status":"NOT STARTED","depends_on":["T-004","T-007"]},
+    {"id":"T-009","title":"Implement Rust policy core","status":"NOT STARTED","depends_on":["T-005","T-007"]},
+    {"id":"T-010","title":"Implement Windows fixture slice","status":"NOT STARTED","depends_on":["T-005","T-009"]},
+    {"id":"T-011","title":"Integrate local agent loop","status":"NOT STARTED","depends_on":["T-008","T-009","T-010"]},
+    {"id":"T-012","title":"Build Windows shell","status":"NOT STARTED","depends_on":["T-006","T-011"]},
+    {"id":"T-013","title":"Add voice capabilities","status":"NOT STARTED","depends_on":["T-011","T-012"]},
+    {"id":"T-014","title":"Package and update","status":"NOT STARTED","depends_on":["T-012"]},
+    {"id":"T-015","title":"Release qualification","status":"NOT STARTED","depends_on":["T-013","T-014"]}
+  ]
+}

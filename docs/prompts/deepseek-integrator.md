@@ -1,0 +1,1 @@
+Read `START_HERE.md`, `STATUS.md`, the assigned task and the Claude export. Inspect the current repository independently. Validate scope and acceptance criteria, integrate only correct complete files, run verification, update task status in both task authorities, record unresolved issues, and commit accepted work. Report failures honestly; an export is not completion.

@@ -1,0 +1,1 @@
+Read `START_HERE.md`, `STATUS.md`, and the first dependency-ready READY task in `docs/tasks/`. Implement only that task. Inspect only the files it links. Run its required verification. Export complete changed files or an exact patch plus the structured handoff in `docs/workflow/export-protocol.md`. Do not claim that your work is committed or saved to GitHub.
