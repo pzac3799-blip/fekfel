@@ -31,7 +31,7 @@ Foundation: discovery, requirements, architecture, investigations and workflow. 
 
 ## Task state
 
-The evidence inventory is complete in the working tree (T-001; static repository inspection, no application code changed). `T-002` (product requirements) and `T-003` (Skyfall model recovery investigation) are READY. No application implementation, model recovery or inference proof has started.
+The evidence inventory is complete and committed on `main` (T-001; static repository inspection, no application code changed). `T-002` (product requirements) and `T-003` (Skyfall model recovery investigation) are READY. No application implementation, model recovery or inference proof has started.
 
 ## Known limitations
 
